@@ -1,0 +1,25 @@
+[x] Implementar BD
+    [x] Scripts de creacion
+[] Mejorar Perfil
+    [] Seccion Carrucel
+    [] Seccion post del usuario
+    [] Seccion descripcion del usuario 
+[ ] Implementar MVC
+    [x] Modelos de la base de datos
+        [x] post
+        [x] usuario
+        [x] perfil > esta dentro d user
+        [x] login
+        [x] register
+    [] Controladores
+        [x] post
+        [] perfil
+        [x] inicio 
+        [x] login
+        [x] register
+    [] vistas 
+        [] post, inicio, perfil
+[] Implementar Captcha en REGISTRO     
+[x] Implementar mensaje de SUCCESS en LOGIN   
+
+
